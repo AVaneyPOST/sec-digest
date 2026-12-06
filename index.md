@@ -1,6 +1,7 @@
 # Security digests
 Daily security intelligence digest. Telecom-focused.
 
+- [2026-12-06](digests/2026-12-06.md)
 - [2026-12-05](digests/2026-12-05.md)
 - [2026-12-04](digests/2026-12-04.md)
 - [2026-12-03](digests/2026-12-03.md)
